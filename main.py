@@ -1,0 +1,14 @@
+app/
+  main.py
+  config/
+    settings.py
+  models/
+    request.py
+  routes/
+    summarize.py
+  services/
+    summarizer.py
+  utils/
+    logging.py
+requirements.txt
+.env.example
